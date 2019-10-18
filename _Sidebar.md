@@ -1,1 +1,1 @@
-[首页](https://github.com/18510047382/A-Keyboard/wiki/%E9%A6%96%E9%A1%B5)
+[Home](https://github.com/18510047382/A-Keyboard/wiki/Home)
