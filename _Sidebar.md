@@ -1,3 +1,6 @@
+### English
+[Home](https://github.com/18510047382/A-Keyboard/wiki/Home_en)
+
 ### Chinese:
 [Home](https://github.com/18510047382/A-Keyboard/wiki/Home)
 
