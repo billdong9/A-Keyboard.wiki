@@ -1,8 +1,8 @@
 ### English
-[Home](https://github.com/18510047382/A-Keyboard/wiki/Home_en)
+[Home](https://github.com/18510047382/A-Keyboard/wiki/Home)
 
 ### Chinese:
-[Home](https://github.com/18510047382/A-Keyboard/wiki/Home)
+[Home](https://github.com/18510047382/A-Keyboard/wiki/Home_zh)
 
 [安装](https://github.com/18510047382/A-Keyboard/wiki/%E5%AE%89%E8%A3%85)
 
