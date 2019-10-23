@@ -3,6 +3,8 @@
 
 [Installation](https://github.com/18510047382/A-Keyboard/wiki/Installation)
 
+[Usage](https://github.com/18510047382/A-Keyboard/wiki/Usage)
+
 ### Chinese:
 [Home](https://github.com/18510047382/A-Keyboard/wiki/Home_zh)
 
