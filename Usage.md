@@ -26,7 +26,7 @@ const keyboard = new aKeyboard.mobileKeyboard({
 
 the `el` of the rendering keyboard must be entered, and the `style` and `fixedBottomCenter` attributes are optional on both keyboards.
 
-### event function
+### Event function
 The `keyboard` class provides 2 functions, `inputOn` and `onclick`:
 
 ```javascript
