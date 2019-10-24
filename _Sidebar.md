@@ -5,6 +5,8 @@
 
 [Usage](https://github.com/18510047382/A-Keyboard/wiki/Usage)
 
+[Template](https://github.com/18510047382/A-Keyboard/wiki/Template)
+
 ### Chinese:
 [Home](https://github.com/18510047382/A-Keyboard/wiki/Home_zh)
 
