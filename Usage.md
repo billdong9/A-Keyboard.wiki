@@ -33,6 +33,6 @@ The `keyboard` class provides 2 functions, `inputOn` and `onclick`:
 // Used to set the target element of the input. After setting, the user can click on the key on the keyboard to input the content in the target element.
 keyboard.inputOn(Target element selector, Target element input type (value、innerHTML、innerText));
 
-// Used to set button click events (which will override the default event)
+// Used to set button click events (which will override the default event) [Set key name to *, all keys will be selected]
 keyboard.onclick(Key name, Event function);
 ```
