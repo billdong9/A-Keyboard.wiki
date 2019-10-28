@@ -36,3 +36,66 @@ keyboard.inputOn(Target element selector, Target element input type (value、inn
 // Used to set button click events (which will override the default event) [Set key name to *, all keys will be selected]
 keyboard.onclick(Key name, Event function);
 ```
+
+### About Vue
+We provide a vue-based virtual keyboard in the official v1.0.0 release. You can use it after installing vue and indexVue.js in the following ways:
+
+**HTML:**
+```html
+<!-- Rendering a normal keyboard -->
+<!-- using v-bind(:) to convert a string to boolean  -->
+<!-- using :style to set CSS style -->
+<a-keyboard :fixed-bottom-center="fixedBottomCenter" :style="styleObject" :input-on="inputOnObject" :onclick="onclickObject"></a-keyboard>
+
+<!-- Rendering a number keyboard is the same as rendering a normal keyboard with the same HTML code. The only difference is the JS code. -->
+```
+
+**JavaScript：**
+```javascript
+// Rendering a normal keyboard
+const keyboard = new Vue({
+    el: '#main',
+    components: {
+        'a-keyboard': aKeyboardVue.keyboard
+    },
+    data: {
+        fixedBottomCenter: false,
+        styleObject: {},
+        inputOnObject: {
+            inputEl: '#input',
+            inputType: 'value'
+        },
+        onclickObject: {
+            Enter: function() {
+                alert('oh! 这是自定义事件！它覆盖了原始的回车事件。This is a custom event! It override the original enter event.');
+            },
+            // '*': function() {
+            //     alert('oh! 这是自定义事件，它覆盖了所有的键。This is a custom event that covers all the keys.')
+            // }
+        }
+    }
+})
+
+// Rendering a number keyboard
+const keyboard = new Vue({
+    el: '#main',
+    components: {
+        'a-keyboard': aKeyboardVue.numberKeyboard
+    },
+    data: {
+        fixedBottomCenter: true,
+        inputOnObject: {
+            inputEl: '#input',
+            inputType: 'value'
+        },
+        onclickObject: {
+            Enter: function() {
+                alert('oh! 这是自定义事件！它覆盖了原始的回车事件。This is a custom event! It override the original enter event.');
+            },
+            // '*': function() {
+            //     alert('oh! 这是自定义事件，它覆盖了所有的键。This is a custom event that covers all the keys.')
+            // }
+        }
+    }
+})
+```
