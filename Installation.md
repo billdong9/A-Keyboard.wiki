@@ -40,3 +40,19 @@ const numberKeyboard = require('./akeyboard/src/keyboard.number.js');
 // Requiring a mobile keyboard
 const mobileKeyboard = require('./akeyboard/src/keyboard.mobile.js');
 ```
+
+### About Vue
+When you install an A-Keyboard version bigger than 1.0.0-beta.3, you can import the indexVue.js file for A-Keyboard for vue by:
+
+** (The way to install CSS files in Vue is exactly the same as in the previous tutorial, only the way to install JS files is slightly different)**
+
+#### Importing JS files
+```html
+<script src="indexVue.js"></script>
+```
+
+##### CDN
+You can also use CDN:
+```html
+<script src="https://cdn.jsdelivr.net/npm/akeyboard@version/indexVue.js"></script>
+```
